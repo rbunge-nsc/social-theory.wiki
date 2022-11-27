@@ -1,0 +1,1 @@
+Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_. AltaMira Press.
