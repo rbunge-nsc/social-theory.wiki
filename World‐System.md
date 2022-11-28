@@ -1,1 +1,7 @@
-*World-systems* theory is most associated with the work of Immanuel Wallerstein. 
+*World-systems* theory is most associated with the work of Immanuel Wallerstein. The idea is to define a unit of analysis for social history that is larger than a nation-state, but smaller than the entire world. In ancient times, for example, China, India, Mesopotamia, Egypt, and the Americas were relatively unconnected with each other, so each would have been a different world-system. World-systems theory focuses on economic and political variables primarily. This leads to a series of related definitions:
+
+*World system* - a world-system that expands to include the entire world. The current world system arose from events such as the opening of Japan in 1853, which completed the process begun by Columbus in 1492 of connecting all major world societies to the European world-system.
+
+*World-economy* - the economic dimension of a world-system. In historical times, there were multiple world-economies. Currently, all previous world-economies have merged.
+
+*World economy* - a single system of trade and production encompassing the whole world. We have this now. This does not rule out the idea of trade barriers, tariffs, national monopolies and other measures to create relative isolation of certain national economies from the world economy. (The presences of a world economy does not imply wide-open globalism by all participants). But presence of a current world economy is demonstrated by the impossibility of understanding national or local economies without reference to global trends, technologies, and trading patterns. . 
