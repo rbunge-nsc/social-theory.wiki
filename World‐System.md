@@ -1,1 +1,1 @@
-s
+World-systems theory is most associated with the work of Immanuel Wallerstein. 
