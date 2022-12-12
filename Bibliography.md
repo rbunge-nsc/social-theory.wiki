@@ -1,3 +1,5 @@
+Braudel, F. (1995). _A History of Civilizations_. Penguin.
+
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
 Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_. AltaMira Press.
