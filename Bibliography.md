@@ -1,5 +1,9 @@
 Braudel, F. (1995). _A History of Civilizations_. Penguin.
 
+Diamond, J. (1999). _Guns, Germs, and Steel: the fates of human societies. W. W. Norton.
+
+Ferguson, N. (2011). _Civilization: the west and the rest. Penguin.
+
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
 Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_. AltaMira Press.
