@@ -18,4 +18,6 @@ Wallerstein, I. (1995). Hold the tiller firm: on method and the unit of analysis
 
 Wallerstein, I. (1995). _The Modern World-System: Capitalist agriculture and the origins of the european world-economy in the sixteenth century_. Academic Press. 
 
+Wilkenson, D. (1995). Central Civilization. In Sanderson, S. (Ed.) (1995). Civilizations and World Systems: Studying world-historical change(pp 46-74). AltaMira Press.
+
 Wilkenson, D. (1995). Civilizations _are_ world systems! In Sanderson, S. (Ed.) (1995). Civilizations and World Systems: Studying world-historical change(pp 248-260). AltaMira Press.
