@@ -4,6 +4,8 @@ Diamond, J. (1999). _Guns, Germs, and Steel: the fates of human societies_. W. W
 
 Ferguson, N. (2011). _Civilization: the west and the rest_. Penguin.
 
+Gordon, D. (2017). “civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
+
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
 Petito, F. (2016). Dialogue of civilizations in a multipolar world: Toward a multicivilizational-multiplex world order. _International Studies Review, 18_(1), 78–91. https://doi.org/10.1093/isr/viv030 
