@@ -1,8 +1,8 @@
 Braudel, F. (1995). _A History of Civilizations_. Penguin.
 
-Diamond, J. (1999). _Guns, Germs, and Steel: the fates of human societies. W. W. Norton.
+Diamond, J. (1999). _Guns, Germs, and Steel: the fates of human societies_. W. W. Norton.
 
-Ferguson, N. (2011). _Civilization: the west and the rest. Penguin.
+Ferguson, N. (2011). _Civilization: the west and the rest_. Penguin.
 
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
