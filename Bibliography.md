@@ -6,6 +6,8 @@ Ferguson, N. (2011). _Civilization: the west and the rest_. Penguin.
 
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
+Petito, F. (2016). Dialogue of civilizations in a multipolar world: Toward a multicivilizational-multiplex world order. _International Studies Review, 18_(1), 78–91. https://doi.org/10.1093/isr/viv030 
+
 Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_. AltaMira Press.
 
 Wallerstein, I. (1995). Hold the tiller firm: on method and the unit of analysis. In Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_(pp 239-247). AltaMira Press.
