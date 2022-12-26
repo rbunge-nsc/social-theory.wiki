@@ -1,3 +1,7 @@
+Botz-Bornstein, T. (2012) "What is the difference between culture and civilization?: two hundred fifty years of confusion,"
+_Comparative Civilizations Review, 66_ (4).
+https://scholarsarchive.byu.edu/ccr/vol66/iss66/4
+
 Braudel, F. (1995). _A History of Civilizations_. Penguin.
 
 Diamond, J. (1999). _Guns, Germs, and Steel: the fates of human societies_. W. W. Norton.
