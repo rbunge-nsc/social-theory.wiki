@@ -8,7 +8,7 @@ Diamond, J. (1999). _Guns, Germs, and Steel: the fates of human societies_. W. W
 
 Ferguson, N. (2011). _Civilization: the west and the rest_. Penguin.
 
-Gordon, D. (2017). “civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
+Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
 
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
