@@ -13,7 +13,7 @@ Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society,
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
 Maxwell, R. (2021) "The human search for a sense of wholeness," _Comparative Civilizations
-Review:, 85_ : No. 85(6). https://scholarsarchive.byu.edu/ccr/vol85/iss85/6
+Review:, 85_(6). https://scholarsarchive.byu.edu/ccr/vol85/iss85/6
 
 Petito, F. (2016). Dialogue of civilizations in a multipolar world: Toward a multicivilizational-multiplex world order. _International Studies Review, 18_(1), 78–91. https://doi.org/10.1093/isr/viv030 
 
