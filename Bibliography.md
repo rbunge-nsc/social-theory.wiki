@@ -21,6 +21,9 @@ Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-his
 
 Schulz, D. (2020). Progress and civilization in Whitehead. _Process Studies, 49_(2), 188–208. https://doi.org/10.5406/processstudies.49.2.0188 
 
+Targowski, A. (2014) "From globalization waves to global civilization," _Comparative Civilizations Review, 70_ (70).
+https://scholarsarchive.byu.edu/ccr/vol70/iss70/7
+
 Wallerstein, I. (1995). Hold the tiller firm: on method and the unit of analysis. In Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_(pp 239-247). AltaMira Press.
 
 Wallerstein, I. (1995). _The Modern World-System: Capitalist agriculture and the origins of the european world-economy in the sixteenth century_. Academic Press. 
