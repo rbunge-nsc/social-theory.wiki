@@ -2,7 +2,7 @@ Freire, P. (1973). _Education for critical consciousness_. Continuum.
 
 Freire, P. (2004). _Pedagogy of indignation_. Paradigm.
 
-Freire, P. (1970, 1993). _Pedagogy of the oppressed_. Continuum.
+Freire, P. (1970). _Pedagogy of the oppressed_. Continuum.
 
 hooks, b. (2001). _All about love: New visions_. HarperCollins.
 
