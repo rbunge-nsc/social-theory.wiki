@@ -1,3 +1,5 @@
 hooks, b. (2001). _All about Love: new visions_. HarperCollins.
 
+hooks, b. (1994). _Teaching to Transgress: education as the practice of freedom_. Routledge.
+
 Kendi, I. (2019). _How to be an Antiracist_. One World.
