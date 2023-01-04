@@ -1,3 +1,5 @@
+Freire, P. (2004). Pedagogy of Indignation_. Paradigm.
+
 Freire, P. (1970, 1993). _Pedagogy of the Oppressed_. Continuum.
 
 hooks, b. (2001). _All about Love: new visions_. HarperCollins.
