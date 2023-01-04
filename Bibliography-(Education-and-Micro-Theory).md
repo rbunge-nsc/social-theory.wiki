@@ -10,4 +10,6 @@ hooks, b. (1994). _Teaching to Transgress: education as the practice of freedom_
 
 Kendi, I. (2019). _How to be an Antiracist_. One World.
 
+Lefrancois, G. (1988). _Psychology for Teaching_ (6th ed.). Wadsworth.
+
 Morrow, R. & Torres, C. A. (2002). _Reading Freire and Habermas: Critical pedagogy and transformative social change_. Teachers College.
