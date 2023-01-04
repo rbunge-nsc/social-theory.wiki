@@ -1,4 +1,6 @@
-Freire, P. (2004). Pedagogy of Indignation_. Paradigm.
+Freire, P. (1973). _Education for Critical Consciousness_. Continuum.
+
+Freire, P. (2004). _Pedagogy of Indignation_. Paradigm.
 
 Freire, P. (1970, 1993). _Pedagogy of the Oppressed_. Continuum.
 
