@@ -15,3 +15,5 @@ Lefrancois, G. (1988). _Psychology for Teaching_ (6th ed.). Wadsworth.
 Morrow, R. & Torres, C. A. (2002). _Reading Freire and Habermas: Critical pedagogy and transformative social change_. Teachers College.
 
 Van der Kolk, B. (2014). _The Body Keeps the Score: Brain, mind, and body in the healing of trauma_. Penguin. 
+
+Vaillant, G. (1993). _The Wisdom of the Ego_. Harvard.
