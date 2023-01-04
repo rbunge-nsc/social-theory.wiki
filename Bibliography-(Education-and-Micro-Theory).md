@@ -1,19 +1,19 @@
-Freire, P. (1973). _Education for Critical Consciousness_. Continuum.
+Freire, P. (1973). _Education for critical consciousness_. Continuum.
 
-Freire, P. (2004). _Pedagogy of Indignation_. Paradigm.
+Freire, P. (2004). _Pedagogy of indignation_. Paradigm.
 
-Freire, P. (1970, 1993). _Pedagogy of the Oppressed_. Continuum.
+Freire, P. (1970, 1993). _Pedagogy of the oppressed_. Continuum.
 
-hooks, b. (2001). _All about Love: new visions_. HarperCollins.
+hooks, b. (2001). _All about love: New visions_. HarperCollins.
 
-hooks, b. (1994). _Teaching to Transgress: education as the practice of freedom_. Routledge.
+hooks, b. (1994). _Teaching to transgress: Education as the practice of freedom_. Routledge.
 
-Kendi, I. (2019). _How to be an Antiracist_. One World.
+Kendi, I. X. (2019). _How to be an antiracist_. One World.
 
-Lefrancois, G. (1988). _Psychology for Teaching_ (6th ed.). Wadsworth.
+Lefrancois, G. R. (1988). _Psychology for teaching_ (6th ed.). Wadsworth.
 
-Morrow, R. & Torres, C. A. (2002). _Reading Freire and Habermas: Critical pedagogy and transformative social change_. Teachers College.
+Morrow, R. A. & Torres, C. A. (2002). _Reading Freire and Habermas: Critical pedagogy and transformative social change_. Teachers College.
 
-Van der Kolk, B. (2014). _The Body Keeps the Score: Brain, mind, and body in the healing of trauma_. Penguin. 
+Van der Kolk, B. (2014). _The body keeps the score: Brain, mind, and body in the healing of trauma_. Penguin. 
 
-Vaillant, G. (1993). _The Wisdom of the Ego_. Harvard.
+Vaillant, G. E. (1993). _The wisdom of the ego_. Harvard.
