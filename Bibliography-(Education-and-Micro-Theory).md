@@ -1,3 +1,5 @@
+Freire, P. (1970, 1993). _Pedagogy of the Oppressed_. Continuum.
+
 hooks, b. (2001). _All about Love: new visions_. HarperCollins.
 
 hooks, b. (1994). _Teaching to Transgress: education as the practice of freedom_. Routledge.
