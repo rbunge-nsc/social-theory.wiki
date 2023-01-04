@@ -1,1 +1,1 @@
-d
+Kendi, I. (2019). _How to be an Antiracist_. One World.
