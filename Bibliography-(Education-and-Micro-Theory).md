@@ -14,6 +14,15 @@ Lefrancois, G. R. (1988). _Psychology for teaching_ (6th ed.). Wadsworth.
 
 Morrow, R. A. & Torres, C. A. (2002). _Reading Freire and Habermas: Critical pedagogy and transformative social change_. Teachers College.
 
+Riyad A. Shahjahan, R. A. & Edwards, K. T.
+
+Whiteness as futurity and globalization of higher education
+Higher Education (2022) 83:747–764
+
+https://doi.org/10.1007/s10734-021-00702-x
+
+
+
 Van der Kolk, B. (2014). _The body keeps the score: Brain, mind, and body in the healing of trauma_. Penguin. 
 
 Vaillant, G. E. (1993). _The wisdom of the ego_. Harvard.
