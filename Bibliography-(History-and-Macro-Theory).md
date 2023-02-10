@@ -6,6 +6,8 @@ Braudel, F. (1995). _A History of Civilizations_. Penguin.
 
 Diamond, J. (1999). _Guns, Germs, and Steel: the fates of human societies_. W. W. Norton.
 
+Elias, N. (2000). _The Civilizing Process_. (Rev. ed., Jephcott, E., Trans.) Blackwell.
+
 Ferguson, N. (2011). _Civilization: the west and the rest_. Penguin.
 
 Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
