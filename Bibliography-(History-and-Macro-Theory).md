@@ -33,3 +33,5 @@ Wallerstein, I. (1995). _The Modern World-System: Capitalist agriculture and the
 Wilkinson, D. (1995). Central Civilization. In Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_(pp 46-74). AltaMira Press.
 
 Wilkinson, D. (1995). Civilizations _are_ world systems! In Sanderson, S. (Ed.) (1995). _Civilizations and World Systems: Studying world-historical change_(pp 248-260). AltaMira Press.
+
+© 2023. This work is licensed under a [CC BY 1.0 license](https://creativecommons.org/licenses/by/1.0/).
