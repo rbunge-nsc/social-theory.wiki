@@ -14,6 +14,8 @@ Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society,
 
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
+Katzenstein, P. J. (Ed.) (2010). _Civilizations in World Politics: plural and pluralist perspectives_. Routledge.
+
 Maxwell, R. (2021) "The human search for a sense of wholeness," _Comparative Civilizations
 Review:, 85_(6). https://scholarsarchive.byu.edu/ccr/vol85/iss85/6
 
