@@ -21,4 +21,3 @@ Van der Kolk, B. (2014). _The body keeps the score: Brain, mind, and body in the
 
 Vaillant, G. E. (1993). _The wisdom of the ego_. Harvard.
 
-© 2023. This work is licensed under a [CC BY 1.0 license](https://creativecommons.org/licenses/by/1.0/).
