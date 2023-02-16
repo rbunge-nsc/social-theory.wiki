@@ -1,0 +1,1 @@
+In a recent anthology, Peter Katzenstein defined civilizations as “loosely coupled, internally differentiated, elite-centred social systems that are integrated into a global context” (Katzenstein 2010, 5).
