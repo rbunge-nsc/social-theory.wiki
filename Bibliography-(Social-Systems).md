@@ -1,1 +1,1 @@
-Alexrod, R. & Cohen, M. D. (1999). _Harnessing Complexity: Organizational implications of a scientific frontier_. The Free Press. 
+Alexrod, R. & Cohen, M. D. (1999). _Harnessing complexity: Organizational implications of a scientific frontier_. The Free Press. 
