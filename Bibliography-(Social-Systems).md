@@ -1,3 +1,5 @@
 Alexrod, R. & Cohen, M. D. (1999). _Harnessing complexity: Organizational implications of a scientific frontier_. The Free Press. 
 
 Byrne, D. & Callaghan, G. (2nd Ed.) (2023). _Complexity theory and the social sciences_. Routledge.
+
+Jackson, M. O. (2019). _The human network: How your social position determines your power, beliefs, and behaviors. Pantheon. 
