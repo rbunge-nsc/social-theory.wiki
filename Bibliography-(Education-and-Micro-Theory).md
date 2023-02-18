@@ -12,6 +12,8 @@ Kendi, I. X. (2019). _How to be an antiracist_. One World.
 
 Kegan, R. (1982), _The evolving self: Problem and process in human development_. Harvard.
 
+Kuh, G. P. & Whitt, E. J. (1988). _The invisible tapestry: Culture in american colleges and universities_. Washington D.C. Association for the Study of Higher Education. 
+
 Lefrancois, G. R. (1988). _Psychology for teaching_ (6th ed.). Wadsworth.
 
 Morrow, R. A. & Torres, C. A. (2002). _Reading Freire and Habermas: Critical pedagogy and transformative social change_. Teachers College.
