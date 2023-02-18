@@ -6,6 +6,8 @@ Artifact - an object or resource with a definite location. (Axelrod & Cohen, 199
 
 Complex Adaptive Systems (CAS) - a framework for analyzing natural, social, and information systems. Also allows for analysis of cross-domain systems including nature, society, and information in interaction with each other. (Axelrod & Cohen, 1999)
 
+Complicated - many parts, tightly coupled. Deterministic relationships. 
+
 Copying - strategy used to select successful agent or strategy types. (Axelrod & Cohen, 1999)
 
 Interaction pattern - recurring regularities. (Axelrod & Cohen, 1999)
