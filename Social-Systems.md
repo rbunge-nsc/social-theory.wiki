@@ -4,6 +4,8 @@ Agent - a collection of properties and strategies. Agents have locations. Agents
 
 Artifact - an object or resource with a definite location. (Axelrod & Cohen, 1999)
 
+Complex - loosely coupled system with many parts, interacting in non-linear ways. (McChrystal, Collins, Silverman, & Fussell, 2015)
+
 Complex Adaptive Systems (CAS) - a framework for analyzing natural, social, and information systems. Also allows for analysis of cross-domain systems including nature, society, and information in interaction with each other. (Axelrod & Cohen, 1999)
 
 Complicated - many parts, tightly coupled. Deterministic relationships. (McChrystal, Collins, Silverman, & Fussell, 2015)
