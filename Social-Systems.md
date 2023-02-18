@@ -20,6 +20,10 @@ Recombination - strategy used to create new agent or strategy types. Selects spe
 
 Selection - process leading to the increase or decrease of types of agents or strategies. (Axelrod & Cohen, 1999)
 
+Space (conceptual) - allows for interaction of "nearby" agents. (Example, "friends" on social media). (Axelrod & Cohen, 1999)
+
+Space (physical) - location of agents and artifacts. Allows for interaction of "nearby" agents. (Axelrod & Cohen, 1999)
+
 Strategy - purposeful behavior to achieve a goal. (Axelrod & Cohen, 1999)
 
 Structure - in social theory, an interaction pattern based on history. CAS and related theories do not reify structures as independent agents in their own right. Rather, structure is a product of agent interaction and hence, adaptable. (Byrne & Callahan, 2023). 
