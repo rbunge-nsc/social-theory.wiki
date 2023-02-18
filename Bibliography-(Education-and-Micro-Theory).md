@@ -10,7 +10,7 @@ hooks, b. (1994). _Teaching to transgress: Education as the practice of freedom_
 
 Kendi, I. X. (2019). _How to be an antiracist_. One World.
 
-Kegan, R. (1982), _The evolving self: Problem and process in human development. Harvard.
+Kegan, R. (1982), _The evolving self: Problem and process in human development_. Harvard.
 
 Lefrancois, G. R. (1988). _Psychology for teaching_ (6th ed.). Wadsworth.
 
