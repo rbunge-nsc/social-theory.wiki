@@ -4,4 +4,8 @@ Agent - a collection of properties and strategies. Agents have locations. Agents
 
 Artifact - an object or resource with a definite location. (Axelrod & Cohen, 1999)
 
+Population - a collection of agents or strategies. (Axelrod & Cohen, 1999)
+
+System - one or more populations with artifacts. (Axelrod & Cohen, 1999)
+
 
