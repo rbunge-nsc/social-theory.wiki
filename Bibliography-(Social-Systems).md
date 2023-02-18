@@ -2,6 +2,8 @@ Alexrod, R. & Cohen, M. D. (1999). _Harnessing complexity: Organizational implic
 
 Byrne, D. & Callaghan, G. (2nd Ed.) (2023). _Complexity theory and the social sciences_. Routledge.
 
+Freinacht, H. (2017). _The listening society: A metamodern guide to politics, book one_. Metamoderna.
+
 Jackson, M. O. (2019). _The human network: How your social position determines your power, beliefs, and behaviors_. Pantheon.
 
 McChrystal, S. & Butrico, A. (2021). _Risk: A user's guide_. Portfolio/Penguin.
