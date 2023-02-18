@@ -4,4 +4,6 @@ Byrne, D. & Callaghan, G. (2nd Ed.) (2023). _Complexity theory and the social sc
 
 Jackson, M. O. (2019). _The human network: How your social position determines your power, beliefs, and behaviors_. Pantheon.
 
-McChrystal, S. & Butrico, A. (2021). _Risk: A user's guide_. Portfolio/Penguin.  
+McChrystal, S. & Butrico, A. (2021). _Risk: A user's guide_. Portfolio/Penguin.
+
+McChrystal, S., Collins, T., Silverman, D., & Fussell, C. (2015). _Team of teams: New rules of engagement for a complex world_. Portfolio/Penguin.  
