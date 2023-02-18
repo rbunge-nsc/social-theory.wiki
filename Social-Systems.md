@@ -22,6 +22,8 @@ Selection - process leading to the increase or decrease of types of agents or st
 
 Strategy - purposeful behavior to achieve a goal. (Axelrod & Cohen, 1999)
 
+Structure - in social theory, an interaction pattern based on history. CAS and related theories do not reify structures as independent agents in their own right. Rather, structure is a product of agent interaction and hence, adaptable. (Byrne & Callahan, 2023). 
+
 Success criterion - performance measures or scores used to attribute success or failure to agents or strategies. (Axelrod & Cohen, 1999)
 
 System - one or more populations with artifacts. (Axelrod & Cohen, 1999)
