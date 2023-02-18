@@ -6,11 +6,19 @@ Artifact - an object or resource with a definite location. (Axelrod & Cohen, 199
 
 Complex Adaptive Systems (CAS) - a framework for analyzing natural, social, and information systems. Also allows for analysis of cross-domain systems including nature, society, and information in interaction with each other. (Axelrod & Cohen, 1999)
 
+Copying - strategy used to select successful agent or strategy types. (Axelrod & Cohen, 1999)
+
 Interaction pattern - recurring regularities. (Axelrod & Cohen, 1999)
 
 Population - a collection of agents or strategies. (Axelrod & Cohen, 1999)
 
+Recombination - strategy used to create new agent or strategy types. Selects specific elements from prior types and creates a new type. (Axelrod & Cohen, 1999)
+
+Selection - process leading to the increase or decrease of types of agents or strategies. (Axelrod & Cohen, 1999)
+
 Strategy - purposeful behavior to achieve a goal. (Axelrod & Cohen, 1999)
+
+Success criterion - performance measures or scores used to attribute success or failure to agents or strategies. (Axelrod & Cohen, 1999)
 
 System - one or more populations with artifacts. (Axelrod & Cohen, 1999)
 
