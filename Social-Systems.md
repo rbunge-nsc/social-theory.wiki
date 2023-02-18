@@ -4,8 +4,16 @@ Agent - a collection of properties and strategies. Agents have locations. Agents
 
 Artifact - an object or resource with a definite location. (Axelrod & Cohen, 1999)
 
+Interaction pattern - recurring regularities. (Axelrod & Cohen, 1999)
+
 Population - a collection of agents or strategies. (Axelrod & Cohen, 1999)
 
+Strategy - purposeful behavior to achieve a goal. (Axelrod & Cohen, 1999)
+
 System - one or more populations with artifacts. (Axelrod & Cohen, 1999)
+
+Type - agents or strategies with properties in common. (Axelrod & Cohen, 1999)
+
+Variety - diversity of types. (Axelrod & Cohen, 1999)
 
 
