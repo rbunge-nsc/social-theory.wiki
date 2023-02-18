@@ -1,0 +1,7 @@
+This section is a summary guide to social systems terms used in other articles. For more rigorous definitions, or for alternative views on the use of each term, please consult works in the bibliography or other sources. The definitions offered here are for the convenience of readers encountering this body of theory for the first time. 
+
+Agent - a collection of properties and strategies. Agents have locations. Agents interact with other agents and artifacts. (Axelrod & Cohen, 1999)
+
+Artifact - an object or resource with a definite location. (Axelrod & Cohen, 1999)
+
+
