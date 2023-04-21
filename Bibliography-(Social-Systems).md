@@ -1,6 +1,6 @@
 Axelrod, R. & Cohen, M. D. (1999). _Harnessing complexity: Organizational implications of a scientific frontier_. The Free Press. 
 
-Byrne, D. & Callaghan, G. (2nd Ed.) (2023). _Complexity theory and the social sciences_. Routledge.
+Byrne, D. & Callaghan, G. (2nd Ed.) (2023). _Complexity theory and the social sciences: the state of the art_. Routledge.
 
 Freinacht, H. (2017). _The listening society: A metamodern guide to politics, book one_. Metamoderna.
 
