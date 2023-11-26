@@ -21,7 +21,7 @@ Morrow, R. A. & Torres, C. A. (2002). _Reading Freire and Habermas: Critical ped
 Shahjahan, R. A. & Edwards, K. T. (2022). Whiteness as futurity and globalization of higher education. _Higher Education (83)_, 747–764.
 https://doi.org/10.1007/s10734-021-00702-x
 
-Stein, Z. (2019). _Education in a time between worlds: Essays on the future of schools, technology, and society. Bright Alliance. 
+Stein, Z. (2019). _Education in a time between worlds: Essays on the future of schools, technology, and society_. Bright Alliance. 
 
 Van der Kolk, B. (2014). _The body keeps the score: Brain, mind, and body in the healing of trauma_. Penguin. 
 
