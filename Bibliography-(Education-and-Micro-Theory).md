@@ -1,3 +1,5 @@
+Dea, W. (Ed.). (2011). _Igniting brilliance: Integral education for the 21st century_. Integral Publishers 
+
 Freire, P. (1973). _Education for critical consciousness_. Continuum.
 
 Freire, P. (2004). _Pedagogy of indignation_. Paradigm.
