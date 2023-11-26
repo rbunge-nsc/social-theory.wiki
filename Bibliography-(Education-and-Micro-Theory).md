@@ -10,6 +10,8 @@ hooks, b. (2001). _All about love: New visions_. HarperCollins.
 
 hooks, b. (1994). _Teaching to transgress: Education as the practice of freedom_. Routledge.
 
+Horton, M. & Freire, P. (1990), _We make the road by walking: Conversations on education and social change. Temple University Press.
+
 Kendi, I. X. (2019). _How to be an antiracist_. One World.
 
 Kegan, R. (1982), _The evolving self: Problem and process in human development_. Harvard.
