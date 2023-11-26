@@ -12,6 +12,8 @@ Ferguson, N. (2011). _Civilization: the west and the rest_. Penguin.
 
 Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
 
+Graeber D. & Wengrow, D. (2021). _The dawn of everything: A new history of humanity_. Picador. 
+
 Huntington, S. (1996). _The Clash of Civilizations and the Remaking of World Order_. Touchstone.
 
 Katzenstein, P. J. (Ed.) (2010). _Civilizations in World Politics: plural and pluralist perspectives_. Routledge.
