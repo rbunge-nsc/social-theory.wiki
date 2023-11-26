@@ -12,7 +12,9 @@ Ferguson, N. (2011). _Civilization: The west and the rest_. Penguin.
 
 Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
 
-Graeber D. & Wengrow, D. (2021). _The dawn of everything: A new history of humanity_. Picador. 
+Graeber D. & Wengrow, D. (2021). _The dawn of everything: A new history of humanity_. Picador.
+
+Henrich, J. (2020). _The WEIRDest people in the world: How the west became psychologically peculiar and particularly prosperous_. Farrar, Straus, and Giroux.
 
 Huntington, S. (1996). _The clash of civilizations and the remaking of world order_. Touchstone.
 
