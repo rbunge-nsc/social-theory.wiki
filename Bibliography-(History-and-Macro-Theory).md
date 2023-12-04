@@ -14,7 +14,7 @@ Elias, N. (2000). _The civilizing process_. (Rev. ed., Jephcott, E., Trans.) Bla
 
 Ferguson, N. (2011). _Civilization: The west and the rest_. Penguin.
 
-Freinacht, H. (2017). _The listening society: A metamodern guide to politics (book one). Metamoderna. 
+Freinacht, H. (2017). _The listening society: A metamodern guide to politics (book one)_. Metamoderna. 
 
 Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
 
