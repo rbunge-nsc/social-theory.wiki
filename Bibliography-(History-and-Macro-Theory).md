@@ -1,14 +1,20 @@
+Andersen, L. R. (2019). _Metamodernity: Meaning and hope in a complex world_. Nordic Bildung. 
+
 Botz-Bornstein, T. (2012) "What is the difference between culture and civilization?: two hundred fifty years of confusion,"
 _Comparative Civilizations Review, 66_ (4).
 https://scholarsarchive.byu.edu/ccr/vol66/iss66/4
 
 Braudel, F. (1995). _A history of civilizations_. Penguin.
 
+Dempsey, B. G. (2023). _Metamodernism: Or, the cultural logic of cultural logics_. ARC.
+
 Diamond, J. (1999). _Guns, germs, and steel: The fates of human societies_. W. W. Norton.
 
 Elias, N. (2000). _The civilizing process_. (Rev. ed., Jephcott, E., Trans.) Blackwell.
 
 Ferguson, N. (2011). _Civilization: The west and the rest_. Penguin.
+
+Freinacht, H. (2017). _The listening society: A metamodern guide to politics (book one). Metamoderna. 
 
 Gordon, D. (2017). “Civilization” and the self-critical tradition. _Society, 54_(2), 106–123. https://doi.org/10.1007/s12115-017-0110-4 
 
